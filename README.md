@@ -6,4 +6,9 @@
 
 <p align="center"><code>独立开发</code></p>
 
-<p align="center">我喜欢把自己的想法做成能上手试用的应用。</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tagline-still.png">
+    <img src="assets/tagline-typing.gif" width="460" alt="把想法做成能上手试用的应用">
+  </picture>
+</p>
